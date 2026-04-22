@@ -1,0 +1,3 @@
+- Mỗi Entity trong Hibernate phải ánh xạ tới một bảng trong CSDL. Để quản lý dữ liệu,
+Hibernate cần biết cột nào là khóa chính nhằm nhận diện bản ghi và thực hiện thao tác CRUD chính xác
+- Cách cấu hình tên bảng khác với tên Class Java: sử dụng annotation @Table(name = "ten_bang")
